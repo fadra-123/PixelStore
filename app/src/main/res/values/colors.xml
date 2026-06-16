@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#0A0B0F</color>
+    <color name="surface">#181B23</color>
+    <color name="border">#262B36</color>
+    <color name="lime">#D4FF3A</color>
+    <color name="pink">#FF4D7E</color>
+    <color name="blue">#5B8CFF</color>
+</resources>

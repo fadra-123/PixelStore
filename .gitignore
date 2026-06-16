@@ -1,0 +1,30 @@
+# Claude
+.claude/
+CLAUDE.md
+
+# Reference (распакованный ZIP с дизайн-наброском, не нужен в репо)
+_reference/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+build/
+app/build/
+out/
+release/
+
+# Logs & misc
+*.log
+.DS_Store
+Thumbs.db
+
+# Keystore
+*.jks
+*.keystore
